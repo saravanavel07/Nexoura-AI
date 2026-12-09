@@ -1,0 +1,6 @@
+{
+  "name": "Nexora AI Lab",
+  "description": "End-to-end language model creation, training, document Q&A, evaluation, optimization, and local API deployment studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
