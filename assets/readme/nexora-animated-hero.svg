@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Nexora AI Lab — Build, train, and ship language models</title>
+  <desc id="desc">A dark, modern banner with the Nexora geometric logo and softly animated green and blue particles.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B0F"/>
+      <stop offset="1" stop-color="#111820"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16C784"/>
+      <stop offset="1" stop-color="#268BFF"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#16C784" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#16C784" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="380" rx="26" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="25" fill="none" stroke="#26343C"/>
+  <circle cx="1010" cy="180" r="250" fill="url(#halo)"/>
+  <g fill="none" stroke="#26343C" opacity=".55">
+    <path d="M0 300 260 40M100 380 480 0M700 380 1080 0M930 380 1200 110"/>
+    <path d="M0 90h1200M0 190h1200M0 290h1200" opacity=".3"/>
+  </g>
+  <g>
+    <circle cx="780" cy="78" r="2.5" fill="#16C784"><animate attributeName="opacity" values=".25;1;.25" dur="3.2s" repeatCount="indefinite"/><animate attributeName="cy" values="78;66;78" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="292" r="2" fill="#268BFF"><animate attributeName="opacity" values=".2;.9;.2" dur="4s" repeatCount="indefinite"/><animate attributeName="cx" values="900;914;900" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="105" r="3" fill="#16C784"><animate attributeName="opacity" values=".3;1;.3" dur="3.8s" repeatCount="indefinite"/><animate attributeName="cy" values="105;119;105" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="1040" cy="245" r="1.8" fill="#268BFF"><animate attributeName="opacity" values=".2;.8;.2" dur="2.7s" repeatCount="indefinite"/><animate attributeName="cx" values="1040;1026;1040" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="250" r="2" fill="#268BFF"><animate attributeName="opacity" values=".2;.8;.2" dur="4.5s" repeatCount="indefinite"/><animate attributeName="cy" values="250;236;250" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="1150" cy="190" r="2.4" fill="#16C784"><animate attributeName="opacity" values=".2;.85;.2" dur="3.6s" repeatCount="indefinite"/><animate attributeName="cy" values="190;203;190" dur="5.5s" repeatCount="indefinite"/></circle>
+    <g stroke="#268BFF" stroke-opacity=".22"><path d="m780 78 120 214M900 292l140-47M1080 105l70 85M700 250l80-172M1040 245l40-140"/></g>
+  </g>
+  <g transform="translate(72 82)">
+    <path d="M42 3 77 23v40L42 83 7 63V23L42 3Z" stroke="#26343C" stroke-width="2" fill="#111820"/>
+    <path d="M22 59V27l20 12v32L22 59Z" fill="#16C784" fill-opacity=".92"/>
+    <path d="M62 27v32L42 47V15l20 12Z" fill="#268BFF" fill-opacity=".92"/>
+    <path d="m32 33 20 18" stroke="#F1F5F9" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="32" cy="33" r="3" fill="#F1F5F9"/><circle cx="52" cy="51" r="3" fill="#F1F5F9"/>
+  </g>
+  <text x="72" y="208" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-1">Nexora AI Lab</text>
+  <text x="74" y="250" fill="#A7B0BB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Your end-to-end language model engineering workspace.</text>
+  <rect x="74" y="285" width="255" height="3" rx="2" fill="url(#glow)"/>
+  <text x="74" y="322" fill="#16C784" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="2">CREATE  ·  TRAIN  ·  EVALUATE  ·  DEPLOY</text>
+</svg>
